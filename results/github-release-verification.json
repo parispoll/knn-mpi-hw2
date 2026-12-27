@@ -1,0 +1,17 @@
+{
+  "repository": "parispoll/knn-mpi-hw2",
+  "visibility": "private",
+  "assembled_commit": "980863e0ed38f67248072da84347b15e2cc73fab",
+  "workflow_run": 52118590345,
+  "workflow_conclusion": "success",
+  "personal_output": {
+    "path": "knn-personal.mat",
+    "bytes": 83889440,
+    "git_blob_sha": "cbd04f14e29980883d46e1c814a3024a14204f2f",
+    "sha256": "b5e666e2efdb86d8e297cc5f46cb91b02bd3a0b371c05be3c298cc72f39aa6a1"
+  },
+  "verified_package_files": 108,
+  "package_hash_mismatches": [],
+  "temporary_transport_files_remaining": 0,
+  "elearning_submitted": false
+}

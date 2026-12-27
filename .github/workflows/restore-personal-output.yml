@@ -1,0 +1,33 @@
+name: Restore verified personal MAT
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: restore-personal-output
+  cancel-in-progress: false
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout the requested repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify chunks, assemble and commit the original MAT
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -f knn-personal.mat && ! -f personal-upload-manifest.json ]]; then
+            echo 'b5e666e2efdb86d8e297cc5f46cb91b02bd3a0b371c05be3c298cc72f39aa6a1  knn-personal.mat' | sha256sum --check
+            echo 'Personal output already restored and verified.'
+            exit 0
+          fi
+          python3 scripts/restore_personal_upload.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- knn-personal.mat
+          git rm -- knn-personal-upload-00.part knn-personal-upload-01.part knn-personal-upload-02.part knn-personal-upload-03.part knn-personal-upload-04.part personal-upload-manifest.json
+          git commit -m 'Restore verified personal kNN output and remove transport chunks'
+          git push origin HEAD:main

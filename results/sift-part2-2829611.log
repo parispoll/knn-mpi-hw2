@@ -1,0 +1,5 @@
+START data=sift1m part=2 rep=1 at 2026-12-22T16:46:05+02:00
+CSV,2829611,0,sift1m,2,64,1,4966.034701715,4965.304259452,4839.736793611,1946.162738547
+OUTPUT /scratch/p/paripoll/knn-hw2/2829611/part-2-rep1.mat: OK; n=1000000 d=128
+END part=2 rep=1 at 2026-12-22T18:08:54+02:00
+CONFIG_COMPLETE results/config-2829611; output=/scratch/p/paripoll/knn-hw2/2829611

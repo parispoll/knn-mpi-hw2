@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="800" height="420" preserveAspectRatio="xMinYMin meet" viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="800" height="420"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-420)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="26" y="390" style="font-family: Arial-Bold; font-size: 19px;fill: rgb(8%,20%,28%); stroke:none;" transform="translate(0,780) scale(1,-1)">Μέρος 1 στην ίδια δέσμευση 128 CPUs (s)</text>
+			<text x="26" y="14" style="font-family: Arial; font-size: 10.5px;fill: rgb(37%,45%,50%); stroke:none;" transform="translate(0,28) scale(1,-1)">on/off: MPI progress thread. Ταχύτερη μετρημένη διαμόρφωση: 128×1 off.</text>
+			<g transform="">
+				<path d="M 70,77 L 750,77 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 70,127 L 750,127 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 70,177 L 750,177 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 70,227 L 750,227 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 70,277 L 750,277 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 70,327 L 750,327 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<g transform="">
+					<rect x="150.95238095238096" y="77.0" width="64.76190476190476" height="197.78359633083335" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,52%,48%); fill-rule: evenodd;"/>
+					<rect x="377.6190476190476" y="77.0" width="64.76190476190476" height="166.91456530166667" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,52%,48%); fill-rule: evenodd;"/>
+					<rect x="604.2857142857142" y="77.0" width="64.76190476190482" height="100.82565009666666" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,52%,48%); fill-rule: evenodd;"/>
+					<g transform=""/>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 70,77 L 750,77 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 70,77 L 70,72 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 296.666667,77 L 296.666667,72 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 523.333333,77 L 523.333333,72 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 750,77 L 750,72 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,183.333333,72)">
+							<text x="-21.85546875" y="-12.0" style="font-family: Arial; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-24) scale(1,-1)">64×2 on</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,410,72)">
+							<text x="-21.8525390625" y="-12.0" style="font-family: Arial; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-24) scale(1,-1)">64×2 off</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,636.666667,72)">
+							<text x="-25.189453125" y="-12.0" style="font-family: Arial; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-24) scale(1,-1)">128×1 off</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 70,77 L 70,327 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 70,77 L 65,77 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 70,127 L 65,127 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 70,177 L 65,177 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 70,227 L 65,227 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 70,277 L 65,277 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 70,327 L 65,327 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,65,77)">
+							<text x="-6.673828125" y="-4.800000000000001" style="font-family: Arial; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-9) scale(1,-1)">0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,65,127)">
+							<text x="-13.34765625" y="-4.800000000000001" style="font-family: Arial; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-9) scale(1,-1)">60</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,65,177)">
+							<text x="-20.021484375" y="-4.800000000000001" style="font-family: Arial; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-9) scale(1,-1)">120</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,65,227)">
+							<text x="-20.021484375" y="-4.800000000000001" style="font-family: Arial; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-9) scale(1,-1)">180</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,65,277)">
+							<text x="-20.021484375" y="-4.800000000000001" style="font-family: Arial; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-9) scale(1,-1)">240</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,65,327)">
+							<text x="-20.021484375" y="-4.800000000000001" style="font-family: Arial; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-9) scale(1,-1)">300</text>
+						</g>
+					</g>
+				</g>
+			</g>
+			<text x="80" y="354" style="font-family: Arial-Bold; font-size: 13px;fill: rgb(0%,52%,48%); stroke:none;" transform="translate(0,708) scale(1,-1)">Προσωπικό σύνολο</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "report_pages": 4,
+  "recorded_measurements": 26,
+  "gist_seconds": 27538.452781102,
+  "gist_pending": false,
+  "plots": [
+    "datasets-part3.pdf",
+    "memory.pdf",
+    "overlap-reference.pdf",
+    "progress-configurations.pdf",
+    "repetitions.pdf",
+    "scaling-speedup.pdf",
+    "scaling-time.pdf"
+  ]
+}

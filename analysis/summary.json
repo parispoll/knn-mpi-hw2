@@ -1,0 +1,18 @@
+{
+  "full_search_count": 26,
+  "part3_repetitions": {
+    "count": 5,
+    "mean": 259.0373592934,
+    "sample_stdev": 8.698152338519053,
+    "min": 253.445005922,
+    "max": 273.972766696,
+    "median": 254.193284207,
+    "cv_percent": 3.3578756215882533
+  },
+  "overlap": {
+    "compute": 199.837927111,
+    "comm": 0.968695299,
+    "both": 230.118627322
+  },
+  "compute_plus_comm_minus_both": -29.31200491200002
+}

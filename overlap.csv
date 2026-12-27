@@ -1,0 +1,4 @@
+job,step,data,p,thread,mode,seconds
+2829620,0,personal,64,0,compute,199.837927111
+2829620,1,personal,64,1,comm,0.968695299
+2829620,2,personal,64,1,both,230.118627322

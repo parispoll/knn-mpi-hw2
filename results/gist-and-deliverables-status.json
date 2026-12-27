@@ -1,0 +1,20 @@
+{
+  "gist_prepare_job": "2830552",
+  "gist_job": "2830553",
+  "gist_validation_job": "2830554",
+  "gist_observed_state": "COMPLETED 0:0, validator PASS",
+  "gist_start_local": "2026-12-23T18:59:27+02:00",
+  "gist_last_observed_elapsed": "07:39:12 job; 27538.452781102 s algorithm",
+  "gist_build": "knn_gist, SIMD_FLAGS; baseline knn checksum unchanged",
+  "gist_prepare_result": "PASS C/MPI tests and independent full small n257,d960 validation",
+  "gist_csv_remote": "/home/p/paripoll/knn-hw2-run/results/gist-2830553/times.csv",
+  "gist_output_remote": "/scratch/p/paripoll/knn-hw2/2830553/part-3.mat",
+  "gist_validation_log_remote": "/home/p/paripoll/knn-hw2-run/knn-check-gist-2830554.out",
+  "report": "homework-2/template/deliverables/report-11209.pdf",
+  "report_status": "Final 4 pages, GIST included, rendered and inspected",
+  "spaces_page_id": "page_85b1ac5adf9c819192db2af7a723dd41",
+  "spaces_artifact_ref": "artifact_external_62c0e52a-9b66-4026-8826-f980a000277e",
+  "slide_count": 5,
+  "slides_status": "Final 5 slides; GIST included; pending bracket removed; rendered and inspected",
+  "next": "GitHub synchronization and final review of AI export remain separate repository tasks. No elearning submission."
+}

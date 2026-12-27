@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="800" height="420" preserveAspectRatio="xMinYMin meet" viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="800" height="420"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-420)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="26" y="390" style="font-family: Arial-Bold; font-size: 19px;fill: rgb(8%,20%,28%); stroke:none;" transform="translate(0,780) scale(1,-1)">MaxRSS ανά βήμα στα 64 MPI tasks (MiB)</text>
+			<text x="26" y="14" style="font-family: Arial; font-size: 10.5px;fill: rgb(37%,45%,50%); stroke:none;" transform="translate(0,28) scale(1,-1)">sacct, μέγιστο task ανά step. Δειγματοληψία ολόκληρου βήματος, μαζί με τελική έξοδο.</text>
+			<g transform="">
+				<path d="M 70,77 L 750,77 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 70,127 L 750,127 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 70,177 L 750,177 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 70,227 L 750,227 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 70,277 L 750,277 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 70,327 L 750,327 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<g transform="">
+					<rect x="127.82312925170068" y="77.0" width="46.25850340136053" height="64.72935267857144" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,52%,48%); fill-rule: evenodd;"/>
+					<rect x="354.4897959183673" y="77.0" width="46.25850340136054" height="111.57366071428572" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,52%,48%); fill-rule: evenodd;"/>
+					<rect x="581.156462585034" y="77.0" width="46.258503401360485" height="224.2522321428571" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,52%,48%); fill-rule: evenodd;"/>
+					<rect x="192.58503401360542" y="77.0" width="46.25850340136054" height="47.86830357142857" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(82%,41%,15%); fill-rule: evenodd;"/>
+					<rect x="419.25170068027205" y="77.0" width="46.25850340136054" height="51.015625" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(82%,41%,15%); fill-rule: evenodd;"/>
+					<rect x="645.9183673469387" y="77.0" width="46.2585034013606" height="77.11495535714286" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(82%,41%,15%); fill-rule: evenodd;"/>
+					<g transform=""/>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 70,77 L 750,77 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 70,77 L 70,72 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 296.666667,77 L 296.666667,72 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 523.333333,77 L 523.333333,72 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 750,77 L 750,72 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,183.333333,72)">
+							<text x="-18.6650390625" y="-12.0" style="font-family: Arial; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-24) scale(1,-1)">MNIST</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,410,72)">
+							<text x="-31.2802734375" y="-12.0" style="font-family: Arial; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-24) scale(1,-1)">Προσωπικό</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,636.666667,72)">
+							<text x="-21.333984375" y="-12.0" style="font-family: Arial; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-24) scale(1,-1)">SIFT1M</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 70,77 L 70,327 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 70,77 L 65,77 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 70,127 L 65,127 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 70,177 L 65,177 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 70,227 L 65,227 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 70,277 L 65,277 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 70,327 L 65,327 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,65,77)">
+							<text x="-6.673828125" y="-4.800000000000001" style="font-family: Arial; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-9) scale(1,-1)">0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,65,127)">
+							<text x="-13.34765625" y="-4.800000000000001" style="font-family: Arial; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-9) scale(1,-1)">70</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,65,177)">
+							<text x="-20.021484375" y="-4.800000000000001" style="font-family: Arial; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-9) scale(1,-1)">140</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,65,227)">
+							<text x="-20.021484375" y="-4.800000000000001" style="font-family: Arial; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-9) scale(1,-1)">210</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,65,277)">
+							<text x="-20.021484375" y="-4.800000000000001" style="font-family: Arial; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-9) scale(1,-1)">280</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,65,327)">
+							<text x="-20.021484375" y="-4.800000000000001" style="font-family: Arial; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-9) scale(1,-1)">350</text>
+						</g>
+					</g>
+				</g>
+			</g>
+			<text x="80" y="354" style="font-family: Arial-Bold; font-size: 13px;fill: rgb(0%,52%,48%); stroke:none;" transform="translate(0,708) scale(1,-1)">Μέρος 2</text>
+			<text x="305" y="354" style="font-family: Arial-Bold; font-size: 13px;fill: rgb(82%,41%,15%); stroke:none;" transform="translate(0,708) scale(1,-1)">Μέρος 3</text>
+		</g>
+	</g>
+</svg>

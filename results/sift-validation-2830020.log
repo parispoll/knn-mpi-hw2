@@ -1,0 +1,12 @@
+PASS structure/cross-part agreement: /scratch/p/paripoll/knn-hw2/sift-recovery-2830020/part-1.mat
+PASS structure/cross-part agreement: /scratch/p/paripoll/knn-hw2/sift-recovery-2830020/part-2.mat
+PASS structure/cross-part agreement: /scratch/p/paripoll/knn-hw2/sift-recovery-2830020/part-3.mat
+PASS independent exhaustive reference for sampled row 0
+PASS independent exhaustive reference for sampled row 142857
+PASS independent exhaustive reference for sampled row 285714
+PASS independent exhaustive reference for sampled row 428571
+PASS independent exhaustive reference for sampled row 571428
+PASS independent exhaustive reference for sampled row 714285
+PASS independent exhaustive reference for sampled row 857142
+PASS independent exhaustive reference for sampled row 999999
+PASS large validation: sift1m, 3 files, 1000000 rows; 8 rows independently checked against all candidates

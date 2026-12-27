@@ -156,7 +156,8 @@ def page(canvas,doc):
     canvas.drawString(43,26,'Πολλεζέλ Πάρης, ΑΕΜ 11209 - Homework 2, 2026')
     canvas.drawRightString(A4[0]-43,26,str(doc.page))
 story=[]
-story += [p('Ακριβές all-kNN με MPI',h1),p('<b>Πολλεζέλ Πάρης - ΑΕΜ 11209</b><br/>Παράλληλα και Διανεμημένα Συστήματα 2026',body)]
+story += [p('Ακριβές all-kNN με MPI',h1),p('<b>Πολλεζέλ Πάρης - ΑΕΜ 11209</b><br/>Παράλληλα και Διανεμημένα Συστήματα 2026',body),
+          p('<b>Κώδικας και δεδομένα:</b> <link href="https://github.com/parispoll/knn-mpi-hw2">https://github.com/parispoll/knn-mpi-hw2</link>',small)]
 if gist_time is None:
     story += [p('<b>Προσωρινή έκδοση: η πλήρης μέτρηση GIST εκκρεμεί.</b>',small)]
 story += [p('1. Πρόβλημα και κοινή βάση',h2),
